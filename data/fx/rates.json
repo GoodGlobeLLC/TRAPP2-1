@@ -1,7 +1,7 @@
 {
   "_schema": "valuatio-fx-rates-v1",
   "_description": "USD-anchored FX rates, one convention per currency.",
-  "updatedAt": "2026-11-28T23:59:54.638732Z",
+  "updatedAt": "2026-11-29T05:51:11.889536Z",
   "base": "USD",
   "source": "fetch_fx.py (yfinance)",
   "rates": {
@@ -11,8 +11,8 @@
       "pair": "EURUSD=X"
     },
     "GBP": {
-      "usdPer": 1.3107363,
-      "perUsd": 0.76293,
+      "usdPer": 1.30987775,
+      "perUsd": 0.76343,
       "pair": "GBPUSD=X"
     },
     "AUD": {
@@ -36,8 +36,8 @@
       "pair": "USDKRW=X"
     },
     "CNY": {
-      "usdPer": 0.15049136,
-      "perUsd": 6.6449,
+      "usdPer": 0.15028329,
+      "perUsd": 6.6541,
       "pair": "USDCNY=X"
     },
     "HKD": {
