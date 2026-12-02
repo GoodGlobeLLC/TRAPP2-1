@@ -1,7 +1,7 @@
 {
   "_schema": "valuatio-worldbank-v1",
   "_description": "Annual GDP + trade composition from the World Bank (free API, no key). Data is typically 6-18 months lagged.",
-  "updatedAt": "2026-12-01T06:03:19.357836Z",
+  "updatedAt": "2026-12-02T13:15:17.288654Z",
   "source": "World Bank (api.worldbank.org)",
   "countries": {
     "USA": {
@@ -248,8 +248,6 @@
       "name": "Saudi Arabia",
       "etf": "KSA",
       "iso3": "SAU",
-      "gdpUsd": 1276942933333.33,
-      "gdpUsdYear": "2025",
       "exportsPctGdp": 29.7448740074211,
       "exportsPctGdpYear": "2025",
       "importsPctGdp": 28.1733498505598,
@@ -257,8 +255,7 @@
       "tradePctGdp": 57.9182238579808,
       "tradePctGdpYear": "2025",
       "gdpGrowthPct": 4.50246560191663,
-      "gdpGrowthPctYear": "2025",
-      "gdpRank": 16
+      "gdpGrowthPctYear": "2025"
     },
     "TWN": {
       "name": "Taiwan",
@@ -279,7 +276,7 @@
       "tradePctGdpYear": "2025",
       "gdpGrowthPct": 1.30007790958307,
       "gdpGrowthPctYear": "2025",
-      "gdpRank": 17
+      "gdpRank": 16
     }
   }
 }
