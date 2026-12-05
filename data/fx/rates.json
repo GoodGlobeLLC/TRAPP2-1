@@ -1,7 +1,7 @@
 {
   "_schema": "valuatio-fx-rates-v1",
   "_description": "USD-anchored FX rates, one convention per currency.",
-  "updatedAt": "2026-12-05T01:11:55.464906Z",
+  "updatedAt": "2026-12-05T08:59:11.937847Z",
   "base": "USD",
   "source": "fetch_fx.py (yfinance)",
   "rates": {
@@ -31,13 +31,13 @@
       "pair": "USDJPY=X"
     },
     "KRW": {
-      "usdPer": 0.00075965,
-      "perUsd": 1316.390015,
+      "usdPer": 0.00075603,
+      "perUsd": 1322.699951,
       "pair": "USDKRW=X"
     },
     "CNY": {
-      "usdPer": 0.15015015,
-      "perUsd": 6.66,
+      "usdPer": 0.14994077,
+      "perUsd": 6.6693,
       "pair": "USDCNY=X"
     },
     "HKD": {
@@ -51,8 +51,8 @@
       "pair": "USDTWD=X"
     },
     "INR": {
-      "usdPer": 0.01084011,
-      "perUsd": 92.25,
+      "usdPer": 0.010755,
+      "perUsd": 92.980003,
       "pair": "USDINR=X"
     },
     "CAD": {
@@ -116,13 +116,13 @@
       "pair": "USDTHB=X"
     },
     "IDR": {
-      "usdPer": 5.549e-05,
-      "perUsd": 18020.300781,
+      "usdPer": 5.435e-05,
+      "perUsd": 18400.0,
       "pair": "USDIDR=X"
     },
     "MYR": {
-      "usdPer": 0.23996928,
-      "perUsd": 4.1672,
+      "usdPer": 0.23877745,
+      "perUsd": 4.188,
       "pair": "USDMYR=X"
     },
     "RUB": {
