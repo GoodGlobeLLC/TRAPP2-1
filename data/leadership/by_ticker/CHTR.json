@@ -1,6 +1,6 @@
 {
   "ticker": "CHTR",
-  "fetchedAt": "2026-11-30T15:17:49.299362Z",
+  "fetchedAt": "2026-12-07T15:10:16.888427Z",
   "people": [
     {
       "qid": "Q114704965",
@@ -171,9 +171,9 @@
         "image": null,
         "occupations": [],
         "education": [
-          "University of Virginia",
           "Princeton University",
-          "University of Mississippi"
+          "University of Mississippi",
+          "University of Virginia"
         ],
         "employers": [],
         "positions": []
@@ -194,8 +194,8 @@
           "financier"
         ],
         "education": [
-          "Harvard Business School",
-          "University of Pennsylvania"
+          "University of Pennsylvania",
+          "Harvard Business School"
         ],
         "employers": [],
         "positions": []
@@ -258,10 +258,15 @@
           "businessperson"
         ],
         "education": [
-          "Dartmouth College",
-          "Harvard Business School"
+          "Harvard Business School",
+          "Dartmouth College"
         ],
         "employers": [
+          {
+            "company": "Barnes & Noble",
+            "start": null,
+            "end": null
+          },
           {
             "company": "Electronic Arts",
             "start": null,
@@ -269,11 +274,6 @@
           },
           {
             "company": "Starbucks",
-            "start": null,
-            "end": null
-          },
-          {
-            "company": "Barnes & Noble",
             "start": null,
             "end": null
           }
@@ -294,18 +294,28 @@
         "image": null,
         "occupations": [
           "business executive",
-          "publisher",
-          "entrepreneur"
+          "entrepreneur",
+          "publisher"
         ],
         "education": [
           "Yale School of Engineering and Applied Science",
           "Hopkins School",
           "Johns Hopkins University",
           "New York University Tandon School of Engineering",
-          "Yale University",
-          "New York University"
+          "New York University",
+          "Yale University"
         ],
         "employers": [
+          {
+            "company": "Bell Labs",
+            "start": null,
+            "end": null
+          },
+          {
+            "company": "McKinsey & Company",
+            "start": null,
+            "end": null
+          },
           {
             "company": "Jerrold Electronics",
             "start": null,
@@ -318,16 +328,6 @@
           },
           {
             "company": "General Instrument",
-            "start": null,
-            "end": null
-          },
-          {
-            "company": "Bell Labs",
-            "start": null,
-            "end": null
-          },
-          {
-            "company": "McKinsey & Company",
             "start": null,
             "end": null
           }
