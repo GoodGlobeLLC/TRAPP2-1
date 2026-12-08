@@ -1,75 +1,75 @@
 {
   "_schema": "valuatio-crypto-prices-v1",
   "_description": "Crypto spot prices in USD, 24h market.",
-  "updatedAt": "2026-12-08T12:29:22.705509Z",
+  "updatedAt": "2026-12-08T23:41:48.920979Z",
   "quote": "USD",
   "source": "fetch_crypto.py (yfinance)",
   "prices": {
     "BTC-USD": {
-      "price": 47824.238281,
-      "change24hPct": 0.89,
-      "marketCap": 962117959680,
-      "volume24h": 33731282944
+      "price": 47452.78125,
+      "change24hPct": 0.1,
+      "marketCap": 954258554880,
+      "volume24h": 28027473920
     },
     "ETH-USD": {
-      "price": 1455.089966,
-      "change24hPct": 0.9,
-      "marketCap": 177871437824,
-      "volume24h": 11643262976
+      "price": 1434.420044,
+      "change24hPct": -0.53,
+      "marketCap": 175286583296,
+      "volume24h": 10189501440
     },
     "SOL-USD": {
-      "price": 60.299999,
-      "change24hPct": 1.78,
-      "marketCap": 35818049536,
-      "volume24h": 3264941824
+      "price": 60.02,
+      "change24hPct": 1.3,
+      "marketCap": 35641274368,
+      "volume24h": 2577218304
     },
     "XRP-USD": {
-      "price": 0.8041,
-      "change24hPct": 2.06,
-      "marketCap": 51044098048,
-      "volume24h": 1820750080
+      "price": 0.7921,
+      "change24hPct": 0.53,
+      "marketCap": 50467831808,
+      "volume24h": 1392860416
     },
     "BNB-USD": {
-      "price": 448.940002,
-      "change24hPct": -0.36,
-      "marketCap": 59045781504,
-      "volume24h": 1026284800
+      "price": 447.809998,
+      "change24hPct": -0.61,
+      "marketCap": 58850762752,
+      "volume24h": 883841024
     },
     "ADA-USD": {
-      "price": 0.13079,
-      "change24hPct": 1.13,
-      "marketCap": 4821966848,
-      "volume24h": 203210864
+      "price": 0.12818,
+      "change24hPct": -0.88,
+      "marketCap": 4723617792,
+      "volume24h": 200251872
     },
     "DOGE-USD": {
-      "price": 0.04927,
-      "change24hPct": 1.31,
-      "marketCap": 7735068160,
-      "volume24h": 466099456
+      "price": 0.04874,
+      "change24hPct": 0.22,
+      "marketCap": 7656344576,
+      "volume24h": 418100160
     },
     "AVAX-USD": {
-      "price": 5.798,
-      "change24hPct": 3.89,
-      "marketCap": 2591806976,
-      "volume24h": 202914736
+      "price": 5.699,
+      "change24hPct": 2.12,
+      "marketCap": 2545487616,
+      "volume24h": 207686672
     },
     "DOT-USD": {
-      "price": 0.5393,
-      "change24hPct": 2.12,
-      "marketCap": 925179072,
-      "volume24h": 85799784
+      "price": 0.5259,
+      "change24hPct": -0.41,
+      "marketCap": 902259840,
+      "volume24h": 80173400
     },
     "LINK-USD": {
-      "price": 7.539,
-      "change24hPct": 1.54,
-      "marketCap": 5783682048,
-      "volume24h": 212636064
+      "price": 7.295,
+      "change24hPct": -1.75,
+      "marketCap": 5591213568,
+      "volume24h": 214224720
     },
     "LTC-USD": {
-      "price": 35.946999,
-      "change24hPct": 2.47,
-      "marketCap": 2800776704,
-      "volume24h": 282021152
+      "price": 35.068001,
+      "change24hPct": -0.04,
+      "marketCap": 2731781632,
+      "volume24h": 237674432
     }
   }
 }
