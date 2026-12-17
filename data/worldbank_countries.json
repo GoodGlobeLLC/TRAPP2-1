@@ -1,7 +1,7 @@
 {
   "_schema": "valuatio-worldbank-v1",
   "_description": "Annual GDP + trade composition from the World Bank (free API, no key). Data is typically 6-18 months lagged.",
-  "updatedAt": "2026-12-16T23:01:23.450973Z",
+  "updatedAt": "2026-12-17T19:55:06.898751Z",
   "source": "World Bank (api.worldbank.org)",
   "countries": {
     "USA": {
@@ -10,6 +10,12 @@
       "iso3": "USA",
       "gdpUsd": 30769700000000,
       "gdpUsdYear": "2025",
+      "exportsPctGdp": 10.97469647515,
+      "exportsPctGdpYear": "2024",
+      "importsPctGdp": 14.0413208226783,
+      "importsPctGdpYear": "2024",
+      "tradePctGdp": 25.0160172978284,
+      "tradePctGdpYear": "2024",
       "gdpGrowthPct": 2.16138195623856,
       "gdpGrowthPctYear": "2025",
       "gdpRank": 1
@@ -20,6 +26,12 @@
       "iso3": "CHN",
       "gdpUsd": 19498039388042.6,
       "gdpUsdYear": "2025",
+      "exportsPctGdp": 21.0711983566927,
+      "exportsPctGdpYear": "2025",
+      "importsPctGdp": 16.8851895085867,
+      "importsPctGdpYear": "2025",
+      "tradePctGdp": 37.9563878652794,
+      "tradePctGdpYear": "2025",
       "gdpGrowthPct": 4.95994886240992,
       "gdpGrowthPctYear": "2025",
       "gdpRank": 2
@@ -30,6 +42,12 @@
       "iso3": "JPN",
       "gdpUsd": 4435162999976.94,
       "gdpUsdYear": "2025",
+      "exportsPctGdp": 21.9799093698461,
+      "exportsPctGdpYear": "2024",
+      "importsPctGdp": 22.8730294879112,
+      "importsPctGdpYear": "2024",
+      "tradePctGdp": 44.8529388577573,
+      "tradePctGdpYear": "2024",
       "gdpGrowthPct": 1.19311288444599,
       "gdpGrowthPctYear": "2025",
       "gdpRank": 4
@@ -40,6 +58,12 @@
       "iso3": "DEU",
       "gdpUsd": 5118495916654.89,
       "gdpUsdYear": "2025",
+      "exportsPctGdp": 40.0904914442646,
+      "exportsPctGdpYear": "2025",
+      "importsPctGdp": 37.8757580507361,
+      "importsPctGdpYear": "2025",
+      "tradePctGdp": 77.9662494950008,
+      "tradePctGdpYear": "2025",
       "gdpGrowthPct": 0.228942151650855,
       "gdpGrowthPctYear": "2025",
       "gdpRank": 3
@@ -50,6 +74,12 @@
       "iso3": "IND",
       "gdpUsd": 3908963178796.46,
       "gdpUsdYear": "2025",
+      "exportsPctGdp": 22.2061915674267,
+      "exportsPctGdpYear": "2025",
+      "importsPctGdp": 24.4609370007594,
+      "importsPctGdpYear": "2025",
+      "tradePctGdp": 46.6671285681861,
+      "tradePctGdpYear": "2025",
       "gdpGrowthPct": 7.56666179284244,
       "gdpGrowthPctYear": "2025",
       "gdpRank": 6
@@ -60,24 +90,63 @@
       "iso3": "GBR",
       "gdpUsd": 4002587541846.01,
       "gdpUsdYear": "2025",
+      "exportsPctGdp": 29.9943769185645,
+      "exportsPctGdpYear": "2025",
+      "importsPctGdp": 31.2900176509577,
+      "importsPctGdpYear": "2025",
+      "tradePctGdp": 61.2843945695222,
+      "tradePctGdpYear": "2025",
+      "gdpGrowthPct": 1.38844207858726,
+      "gdpGrowthPctYear": "2025",
       "gdpRank": 5
     },
     "FRA": {
       "name": "France",
       "etf": "EWQ",
       "iso3": "FRA",
+      "gdpUsd": 3379842729586.78,
+      "gdpUsdYear": "2025",
+      "exportsPctGdp": 33.7463535870393,
+      "exportsPctGdpYear": "2025",
+      "importsPctGdp": 34.2283806865662,
+      "importsPctGdpYear": "2025",
+      "tradePctGdp": 67.9747342736055,
+      "tradePctGdpYear": "2025",
       "gdpGrowthPct": 0.804517938987416,
-      "gdpGrowthPctYear": "2025"
+      "gdpGrowthPctYear": "2025",
+      "gdpRank": 7
     },
     "ITA": {
       "name": "Italy",
       "etf": "EWI",
-      "iso3": "ITA"
+      "iso3": "ITA",
+      "gdpUsd": 2559414630840.19,
+      "gdpUsdYear": "2025",
+      "exportsPctGdp": 31.6283491960826,
+      "exportsPctGdpYear": "2025",
+      "importsPctGdp": 30.1995560711302,
+      "importsPctGdpYear": "2025",
+      "tradePctGdp": 61.8279052672127,
+      "tradePctGdpYear": "2025",
+      "gdpGrowthPct": 0.617711401685582,
+      "gdpGrowthPctYear": "2025",
+      "gdpRank": 8
     },
     "BRA": {
       "name": "Brazil",
       "etf": "EWZ",
-      "iso3": "BRA"
+      "iso3": "BRA",
+      "gdpUsd": 2279920092492.13,
+      "gdpUsdYear": "2025",
+      "exportsPctGdp": 17.8207228961707,
+      "exportsPctGdpYear": "2025",
+      "importsPctGdp": 17.4707593653367,
+      "importsPctGdpYear": "2025",
+      "tradePctGdp": 35.2914822615074,
+      "tradePctGdpYear": "2025",
+      "gdpGrowthPct": 2.2857464902475,
+      "gdpGrowthPctYear": "2025",
+      "gdpRank": 10
     },
     "CAN": {
       "name": "Canada",
@@ -85,14 +154,31 @@
       "iso3": "CAN",
       "gdpUsd": 2321181506741.59,
       "gdpUsdYear": "2025",
-      "gdpRank": 7
+      "exportsPctGdp": 31.3153010686057,
+      "exportsPctGdpYear": "2025",
+      "importsPctGdp": 32.2026267873392,
+      "importsPctGdpYear": "2025",
+      "tradePctGdp": 63.5179278559448,
+      "tradePctGdpYear": "2025",
+      "gdpGrowthPct": 1.85340022615217,
+      "gdpGrowthPctYear": "2025",
+      "gdpRank": 9
     },
     "KOR": {
       "name": "South Korea",
       "etf": "EWY",
       "iso3": "KOR",
+      "gdpUsd": 1872374961553.15,
+      "gdpUsdYear": "2025",
+      "exportsPctGdp": 45.987820410608,
+      "exportsPctGdpYear": "2025",
+      "importsPctGdp": 40.521015104263,
+      "importsPctGdpYear": "2025",
+      "tradePctGdp": 86.5088355148709,
+      "tradePctGdpYear": "2025",
       "gdpGrowthPct": 1.00701840291242,
-      "gdpGrowthPctYear": "2025"
+      "gdpGrowthPctYear": "2025",
+      "gdpRank": 12
     },
     "MEX": {
       "name": "Mexico",
@@ -100,11 +186,15 @@
       "iso3": "MEX",
       "gdpUsd": 1835039399229.88,
       "gdpUsdYear": "2025",
+      "exportsPctGdp": 39.6046542677511,
+      "exportsPctGdpYear": "2025",
       "importsPctGdp": 41.0742900792659,
       "importsPctGdpYear": "2025",
+      "tradePctGdp": 80.678944347017,
+      "tradePctGdpYear": "2025",
       "gdpGrowthPct": 0.49702770288711,
       "gdpGrowthPctYear": "2025",
-      "gdpRank": 9
+      "gdpRank": 13
     },
     "AUS": {
       "name": "Australia",
@@ -114,11 +204,13 @@
       "gdpUsdYear": "2025",
       "exportsPctGdp": 23.1860178416598,
       "exportsPctGdpYear": "2025",
+      "importsPctGdp": 23.140692940288,
+      "importsPctGdpYear": "2025",
       "tradePctGdp": 46.3267107819478,
       "tradePctGdpYear": "2025",
       "gdpGrowthPct": 1.35039785076631,
       "gdpGrowthPctYear": "2025",
-      "gdpRank": 10
+      "gdpRank": 14
     },
     "ESP": {
       "name": "Spain",
@@ -134,7 +226,7 @@
       "tradePctGdpYear": "2025",
       "gdpGrowthPct": 2.82495400578509,
       "gdpGrowthPctYear": "2025",
-      "gdpRank": 8
+      "gdpRank": 11
     },
     "IDN": {
       "name": "Indonesia",
@@ -150,7 +242,7 @@
       "tradePctGdpYear": "2025",
       "gdpGrowthPct": 5.10808904438025,
       "gdpGrowthPctYear": "2025",
-      "gdpRank": 11
+      "gdpRank": 15
     },
     "SAU": {
       "name": "Saudi Arabia",
@@ -166,7 +258,7 @@
       "tradePctGdpYear": "2025",
       "gdpGrowthPct": 4.50246560191663,
       "gdpGrowthPctYear": "2025",
-      "gdpRank": 12
+      "gdpRank": 16
     },
     "TWN": {
       "name": "Taiwan",
@@ -187,7 +279,7 @@
       "tradePctGdpYear": "2025",
       "gdpGrowthPct": 1.30007790958307,
       "gdpGrowthPctYear": "2025",
-      "gdpRank": 13
+      "gdpRank": 17
     }
   }
 }
