@@ -1,103 +1,103 @@
 {
   "_schema": "valuatio-fx-rates-v1",
   "_description": "USD-anchored FX rates, one convention per currency.",
-  "updatedAt": "2026-12-18T01:50:29.585040Z",
+  "updatedAt": "2026-12-18T07:25:46.793029Z",
   "base": "USD",
   "source": "fetch_fx.py (yfinance)",
   "rates": {
     "EUR": {
-      "usdPer": 1.0737679,
-      "perUsd": 0.9313,
+      "usdPer": 1.0726161,
+      "perUsd": 0.9323,
       "pair": "EURUSD=X"
     },
     "GBP": {
-      "usdPer": 1.27954137,
-      "perUsd": 0.78153,
+      "usdPer": 1.28006554,
+      "perUsd": 0.78121,
       "pair": "GBPUSD=X"
     },
     "AUD": {
-      "usdPer": 0.64561945,
-      "perUsd": 1.5489,
+      "usdPer": 0.64716542,
+      "perUsd": 1.5452,
       "pair": "AUDUSD=X"
     },
     "NZD": {
-      "usdPer": 0.53553259,
-      "perUsd": 1.8673,
+      "usdPer": 0.53544658,
+      "perUsd": 1.8676,
       "pair": "NZDUSD=X"
     },
     "JPY": {
-      "usdPer": 0.00619974,
-      "perUsd": 161.296997,
+      "usdPer": 0.0062019,
+      "perUsd": 161.240997,
       "pair": "USDJPY=X"
     },
     "KRW": {
-      "usdPer": 0.00074611,
-      "perUsd": 1340.280029,
+      "usdPer": 0.00074457,
+      "perUsd": 1343.060059,
       "pair": "USDKRW=X"
     },
     "CNY": {
-      "usdPer": 0.14908462,
-      "perUsd": 6.7076,
+      "usdPer": 0.14919139,
+      "perUsd": 6.7028,
       "pair": "USDCNY=X"
     },
     "HKD": {
-      "usdPer": 0.12766371,
-      "perUsd": 7.83308,
+      "usdPer": 0.12765197,
+      "perUsd": 7.8338,
       "pair": "USDHKD=X"
     },
     "TWD": {
-      "usdPer": 0.03023066,
-      "perUsd": 33.078999,
+      "usdPer": 0.03018777,
+      "perUsd": 33.125999,
       "pair": "USDTWD=X"
     },
     "INR": {
-      "usdPer": 0.01083623,
-      "perUsd": 92.282997,
+      "usdPer": 0.01082368,
+      "perUsd": 92.389999,
       "pair": "USDINR=X"
     },
     "CAD": {
-      "usdPer": 0.6932986,
-      "perUsd": 1.44238,
+      "usdPer": 0.69303913,
+      "perUsd": 1.44292,
       "pair": "USDCAD=X"
     },
     "CHF": {
-      "usdPer": 1.15446783,
-      "perUsd": 0.8662,
+      "usdPer": 1.15450779,
+      "perUsd": 0.86617,
       "pair": "USDCHF=X"
     },
     "SGD": {
-      "usdPer": 0.76868085,
-      "perUsd": 1.30093,
+      "usdPer": 0.76865134,
+      "perUsd": 1.30098,
       "pair": "USDSGD=X"
     },
     "SEK": {
-      "usdPer": 0.09493467,
-      "perUsd": 10.53356,
+      "usdPer": 0.09493052,
+      "perUsd": 10.53402,
       "pair": "USDSEK=X"
     },
     "NOK": {
-      "usdPer": 0.09995452,
-      "perUsd": 10.00455,
+      "usdPer": 0.1000125,
+      "perUsd": 9.99875,
       "pair": "USDNOK=X"
     },
     "DKK": {
-      "usdPer": 0.14359976,
-      "perUsd": 6.9638,
+      "usdPer": 0.14346584,
+      "perUsd": 6.9703,
       "pair": "USDDKK=X"
     },
     "BRL": {
-      "usdPer": 0.17652873,
-      "perUsd": 5.6648,
+      "usdPer": 0.17645086,
+      "perUsd": 5.6673,
       "pair": "USDBRL=X"
     },
     "MXN": {
-      "usdPer": 0.05014517,
-      "perUsd": 19.942101,
+      "usdPer": 0.05011778,
+      "perUsd": 19.952999,
       "pair": "USDMXN=X"
     },
     "ZAR": {
-      "usdPer": 0.05661039,
-      "perUsd": 17.6646,
+      "usdPer": 0.05648377,
+      "perUsd": 17.704201,
       "pair": "USDZAR=X"
     },
     "SAR": {
@@ -106,38 +106,38 @@
       "pair": "USDSAR=X"
     },
     "ILS": {
-      "usdPer": 0.30157724,
-      "perUsd": 3.3159,
+      "usdPer": 0.30120483,
+      "perUsd": 3.32,
       "pair": "USDILS=X"
     },
     "THB": {
-      "usdPer": 0.02936858,
-      "perUsd": 34.049999,
+      "usdPer": 0.02926544,
+      "perUsd": 34.169998,
       "pair": "USDTHB=X"
     },
     "IDR": {
-      "usdPer": 5.457e-05,
-      "perUsd": 18324.0,
+      "usdPer": 5.43e-05,
+      "perUsd": 18415.0,
       "pair": "USDIDR=X"
     },
     "MYR": {
-      "usdPer": 0.23992321,
-      "perUsd": 4.168,
+      "usdPer": 0.23952095,
+      "perUsd": 4.175,
       "pair": "USDMYR=X"
     },
     "RUB": {
-      "usdPer": 0.01199616,
-      "perUsd": 83.360001,
+      "usdPer": 0.01201793,
+      "perUsd": 83.209,
       "pair": "USDRUB=X"
     },
     "PLN": {
-      "usdPer": 0.24140596,
-      "perUsd": 4.1424,
+      "usdPer": 0.24106259,
+      "perUsd": 4.1483,
       "pair": "USDPLN=X"
     },
     "TRY": {
-      "usdPer": 0.01945745,
-      "perUsd": 51.394199,
+      "usdPer": 0.01945041,
+      "perUsd": 51.4128,
       "pair": "USDTRY=X"
     }
   }
