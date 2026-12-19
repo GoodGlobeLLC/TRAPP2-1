@@ -1,18 +1,18 @@
 {
   "_schema": "valuatio-fx-rates-v1",
   "_description": "USD-anchored FX rates, one convention per currency.",
-  "updatedAt": "2026-12-19T01:39:55.276130Z",
+  "updatedAt": "2026-12-19T06:56:54.997262Z",
   "base": "USD",
   "source": "fetch_fx.py (yfinance)",
   "rates": {
     "EUR": {
-      "usdPer": 1.07306504,
-      "perUsd": 0.93191,
+      "usdPer": 1.06689429,
+      "perUsd": 0.9373,
       "pair": "EURUSD=X"
     },
     "GBP": {
-      "usdPer": 1.27923048,
-      "perUsd": 0.78172,
+      "usdPer": 1.27720451,
+      "perUsd": 0.78296,
       "pair": "GBPUSD=X"
     },
     "AUD": {
@@ -31,18 +31,18 @@
       "pair": "USDJPY=X"
     },
     "KRW": {
-      "usdPer": 0.00074404,
-      "perUsd": 1344.02002,
+      "usdPer": 0.00074239,
+      "perUsd": 1347.0,
       "pair": "USDKRW=X"
     },
     "CNY": {
-      "usdPer": 0.14919806,
-      "perUsd": 6.7025,
+      "usdPer": 0.14917803,
+      "perUsd": 6.7034,
       "pair": "USDCNY=X"
     },
     "HKD": {
-      "usdPer": 0.12763405,
-      "perUsd": 7.8349,
+      "usdPer": 0.12762916,
+      "perUsd": 7.8352,
       "pair": "USDHKD=X"
     },
     "TWD": {
@@ -51,13 +51,13 @@
       "pair": "USDTWD=X"
     },
     "INR": {
-      "usdPer": 0.01083482,
-      "perUsd": 92.294998,
+      "usdPer": 0.01083306,
+      "perUsd": 92.309998,
       "pair": "USDINR=X"
     },
     "CAD": {
-      "usdPer": 0.69338513,
-      "perUsd": 1.4422,
+      "usdPer": 0.69333705,
+      "perUsd": 1.4423,
       "pair": "USDCAD=X"
     },
     "CHF": {
@@ -96,8 +96,8 @@
       "pair": "USDMXN=X"
     },
     "ZAR": {
-      "usdPer": 0.05632279,
-      "perUsd": 17.754801,
+      "usdPer": 0.05642131,
+      "perUsd": 17.723801,
       "pair": "USDZAR=X"
     },
     "SAR": {
@@ -116,13 +116,13 @@
       "pair": "USDTHB=X"
     },
     "IDR": {
-      "usdPer": 5.448e-05,
-      "perUsd": 18355.0,
+      "usdPer": 5.433e-05,
+      "perUsd": 18405.0,
       "pair": "USDIDR=X"
     },
     "MYR": {
-      "usdPer": 0.23912003,
-      "perUsd": 4.182,
+      "usdPer": 0.23897717,
+      "perUsd": 4.1845,
       "pair": "USDMYR=X"
     },
     "RUB": {
