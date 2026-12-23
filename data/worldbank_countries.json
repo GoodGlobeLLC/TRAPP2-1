@@ -1,7 +1,7 @@
 {
   "_schema": "valuatio-worldbank-v1",
   "_description": "Annual GDP + trade composition from the World Bank (free API, no key). Data is typically 6-18 months lagged.",
-  "updatedAt": "2026-12-22T21:01:58.757787Z",
+  "updatedAt": "2026-12-23T20:52:47.751271Z",
   "source": "World Bank (api.worldbank.org)",
   "countries": {
     "USA": {
@@ -14,6 +14,8 @@
       "exportsPctGdpYear": "2024",
       "importsPctGdp": 14.0413208226783,
       "importsPctGdpYear": "2024",
+      "tradePctGdp": 25.0160172978284,
+      "tradePctGdpYear": "2024",
       "gdpGrowthPct": 2.16138195623856,
       "gdpGrowthPctYear": "2025",
       "gdpRank": 1

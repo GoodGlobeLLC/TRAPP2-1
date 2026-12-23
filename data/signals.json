@@ -1,90 +1,87 @@
 {
   "_schema": "valuatio-signals-v1",
-  "updatedAt": "2026-12-22T21:01:59.042560Z",
+  "updatedAt": "2026-12-23T20:52:47.979236Z",
   "tickerCount": 22,
   "signals": {
     "macro": {
-      "raw": 0.6062284561541781,
+      "raw": 0.7472783551753203,
       "confidence": 1.0,
       "tier": "LIVE",
       "note": {
-        "avg_1m_sector_return": 0.0382,
+        "avg_1m_sector_return": NaN,
         "n_sectors": 11,
         "indpro_yoy": 0.0184
       }
     },
     "liquidity": {
-      "raw": -0.1043731391089886,
+      "raw": 0.15002841581124196,
       "confidence": 1.0,
       "tier": "LIVE",
       "note": {
-        "t10y2y": 0.16,
-        "hy_spread": 3.57,
-        "hy_spread_z": 1.57,
-        "hyg_minus_lqd_1m": 0.0047
+        "t10y2y": 0.17,
+        "hy_spread": 3.58,
+        "hy_spread_z": 1.6,
+        "hyg_minus_lqd_1m": NaN
       }
     },
     "volatility": {
-      "raw": 0.6875,
+      "raw": 0.6656249999999999,
       "confidence": 1.0,
       "tier": "LIVE",
       "note": {
-        "vix_level": 17.0,
-        "vix9d_over_vix": 0.8724
+        "vix_level": 17.35,
+        "vix9d_over_vix": 0.8548
       }
     },
     "valuation": {
-      "raw": -0.12852949169505806,
-      "confidence": 0.85,
-      "tier": "LIVE",
+      "raw": null,
+      "confidence": 0.0,
+      "tier": "STALE",
       "note": {
-        "spy_pe": 22.19,
-        "earnings_yield": 0.0451,
-        "real_10y": 0.0125,
-        "fed_model_spread": 0.0326
+        "reason": "no SPY P/E in master.csv"
       }
     },
     "trend": {
-      "raw": 0.034319389665611495,
+      "raw": 1.0,
       "confidence": 1.0,
       "tier": "LIVE",
       "note": {
-        "spy_price": 731.48,
-        "sma50": 741.06,
-        "sma200": 736.18,
-        "pct_above_200dma": -0.0064
+        "spy_price": NaN,
+        "sma50": NaN,
+        "sma200": NaN,
+        "pct_above_200dma": NaN
       }
     },
     "breadth": {
-      "raw": -0.2727272727272727,
+      "raw": -1.0,
       "confidence": 1.0,
       "tier": "LIVE",
       "note": {
-        "pct_sectors_above_50dma": 0.364,
-        "n_above": 4,
+        "pct_sectors_above_50dma": 0.0,
+        "n_above": 0,
         "n_total": 11
       }
     },
     "commodity": {
-      "raw": -0.36477057175242217,
+      "raw": -0.3694100251108387,
       "confidence": 1.0,
       "tier": "LIVE",
       "note": {
-        "copper_60d_return": -0.1488,
-        "oil_60d_return": -0.1762,
-        "gold_oil_ratio": 44.373,
-        "gold_oil_zscore": -0.779,
+        "copper_60d_return": -0.1679,
+        "oil_60d_return": -0.1833,
+        "gold_oil_ratio": 42.771,
+        "gold_oil_zscore": -0.904,
         "n_components": 3
       }
     },
     "crypto": {
-      "raw": -0.6843730146362001,
+      "raw": -0.6182156385610941,
       "confidence": 1.0,
       "tier": "LIVE",
       "note": {
-        "btc_30d_return": -0.2514,
-        "btc_pct_from_50dma": -0.2367,
-        "eth_30d_return": -0.1168,
+        "btc_30d_return": -0.2155,
+        "btc_pct_from_50dma": -0.1778,
+        "eth_30d_return": -0.1023,
         "n_components": 3
       }
     }
