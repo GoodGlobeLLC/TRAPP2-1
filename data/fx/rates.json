@@ -1,7 +1,7 @@
 {
   "_schema": "valuatio-fx-rates-v1",
   "_description": "USD-anchored FX rates, one convention per currency.",
-  "updatedAt": "2026-12-25T12:49:41.797368Z",
+  "updatedAt": "2026-12-25T19:05:57.841777Z",
   "base": "USD",
   "source": "fetch_fx.py (yfinance)",
   "rates": {
@@ -31,23 +31,23 @@
       "pair": "USDJPY=X"
     },
     "KRW": {
-      "usdPer": 0.00074508,
-      "perUsd": 1342.130005,
+      "usdPer": 0.00074673,
+      "perUsd": 1339.170044,
       "pair": "USDKRW=X"
     },
     "CNY": {
-      "usdPer": 0.14992055,
-      "perUsd": 6.6702,
+      "usdPer": 0.14989582,
+      "perUsd": 6.6713,
       "pair": "USDCNY=X"
     },
     "HKD": {
-      "usdPer": 0.12758845,
-      "perUsd": 7.8377,
+      "usdPer": 0.12759334,
+      "perUsd": 7.8374,
       "pair": "USDHKD=X"
     },
     "TWD": {
-      "usdPer": 0.03031314,
-      "perUsd": 32.988998,
+      "usdPer": 0.03031773,
+      "perUsd": 32.984001,
       "pair": "USDTWD=X"
     },
     "INR": {
@@ -66,13 +66,13 @@
       "pair": "USDCHF=X"
     },
     "SGD": {
-      "usdPer": 0.77000078,
-      "perUsd": 1.2987,
+      "usdPer": 0.76994149,
+      "perUsd": 1.2988,
       "pair": "USDSGD=X"
     },
     "SEK": {
-      "usdPer": 0.09536979,
-      "perUsd": 10.4855,
+      "usdPer": 0.09527167,
+      "perUsd": 10.4963,
       "pair": "USDSEK=X"
     },
     "NOK": {
@@ -91,8 +91,8 @@
       "pair": "USDBRL=X"
     },
     "MXN": {
-      "usdPer": 0.05038291,
-      "perUsd": 19.848,
+      "usdPer": 0.05039307,
+      "perUsd": 19.844,
       "pair": "USDMXN=X"
     },
     "ZAR": {
@@ -136,8 +136,8 @@
       "pair": "USDPLN=X"
     },
     "TRY": {
-      "usdPer": 0.01937602,
-      "perUsd": 51.610199,
+      "usdPer": 0.0193753,
+      "perUsd": 51.612099,
       "pair": "USDTRY=X"
     }
   }
