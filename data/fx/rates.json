@@ -1,7 +1,7 @@
 {
   "_schema": "valuatio-fx-rates-v1",
   "_description": "USD-anchored FX rates, one convention per currency.",
-  "updatedAt": "2026-12-26T09:48:10.956474Z",
+  "updatedAt": "2026-12-26T15:57:15.668752Z",
   "base": "USD",
   "source": "fetch_fx.py (yfinance)",
   "rates": {
@@ -86,13 +86,13 @@
       "pair": "USDDKK=X"
     },
     "BRL": {
-      "usdPer": 0.17703188,
-      "perUsd": 5.6487,
+      "usdPer": 0.17719186,
+      "perUsd": 5.6436,
       "pair": "USDBRL=X"
     },
     "MXN": {
-      "usdPer": 0.05039307,
-      "perUsd": 19.844,
+      "usdPer": 0.05037783,
+      "perUsd": 19.85,
       "pair": "USDMXN=X"
     },
     "ZAR": {
