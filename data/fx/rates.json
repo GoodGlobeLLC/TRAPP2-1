@@ -1,13 +1,13 @@
 {
   "_schema": "valuatio-fx-rates-v1",
   "_description": "USD-anchored FX rates, one convention per currency.",
-  "updatedAt": "2026-12-27T16:24:12.532983Z",
+  "updatedAt": "2026-12-27T20:49:43.397934Z",
   "base": "USD",
   "source": "fetch_fx.py (yfinance)",
   "rates": {
     "EUR": {
-      "usdPer": 1.06746376,
-      "perUsd": 0.9368,
+      "usdPer": 1.06963313,
+      "perUsd": 0.9349,
       "pair": "EURUSD=X"
     },
     "GBP": {
@@ -41,13 +41,13 @@
       "pair": "USDCNY=X"
     },
     "HKD": {
-      "usdPer": 0.12759334,
-      "perUsd": 7.8374,
+      "usdPer": 0.1275917,
+      "perUsd": 7.8375,
       "pair": "USDHKD=X"
     },
     "TWD": {
-      "usdPer": 0.03031865,
-      "perUsd": 32.983002,
+      "usdPer": 0.03028651,
+      "perUsd": 33.018002,
       "pair": "USDTWD=X"
     },
     "INR": {
@@ -56,8 +56,8 @@
       "pair": "USDINR=X"
     },
     "CAD": {
-      "usdPer": 0.6973987,
-      "perUsd": 1.4339,
+      "usdPer": 0.69735006,
+      "perUsd": 1.434,
       "pair": "USDCAD=X"
     },
     "CHF": {
@@ -71,8 +71,8 @@
       "pair": "USDSGD=X"
     },
     "SEK": {
-      "usdPer": 0.09527167,
-      "perUsd": 10.4963,
+      "usdPer": 0.09532525,
+      "perUsd": 10.4904,
       "pair": "USDSEK=X"
     },
     "NOK": {
@@ -86,18 +86,18 @@
       "pair": "USDDKK=X"
     },
     "BRL": {
-      "usdPer": 0.17703188,
-      "perUsd": 5.6487,
+      "usdPer": 0.17719186,
+      "perUsd": 5.6436,
       "pair": "USDBRL=X"
     },
     "MXN": {
-      "usdPer": 0.05039307,
-      "perUsd": 19.844,
+      "usdPer": 0.05038291,
+      "perUsd": 19.848,
       "pair": "USDMXN=X"
     },
     "ZAR": {
-      "usdPer": 0.05639045,
-      "perUsd": 17.7335,
+      "usdPer": 0.05638981,
+      "perUsd": 17.7337,
       "pair": "USDZAR=X"
     },
     "SAR": {
@@ -136,8 +136,8 @@
       "pair": "USDPLN=X"
     },
     "TRY": {
-      "usdPer": 0.01937617,
-      "perUsd": 51.609798,
+      "usdPer": 0.01937879,
+      "perUsd": 51.602798,
       "pair": "USDTRY=X"
     }
   }
