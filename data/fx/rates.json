@@ -1,7 +1,7 @@
 {
   "_schema": "valuatio-fx-rates-v1",
   "_description": "USD-anchored FX rates, one convention per currency.",
-  "updatedAt": "2027-01-01T04:30:41.210468Z",
+  "updatedAt": "2027-01-01T13:10:23.326159Z",
   "base": "USD",
   "source": "fetch_fx.py (yfinance)",
   "rates": {
@@ -16,8 +16,8 @@
       "pair": "GBPUSD=X"
     },
     "AUD": {
-      "usdPer": 0.64779425,
-      "perUsd": 1.5437,
+      "usdPer": 0.64775229,
+      "perUsd": 1.5438,
       "pair": "AUDUSD=X"
     },
     "NZD": {
@@ -26,8 +26,8 @@
       "pair": "NZDUSD=X"
     },
     "JPY": {
-      "usdPer": 0.00614009,
-      "perUsd": 162.863998,
+      "usdPer": 0.00615195,
+      "perUsd": 162.550003,
       "pair": "USDJPY=X"
     },
     "KRW": {
@@ -51,8 +51,8 @@
       "pair": "USDTWD=X"
     },
     "INR": {
-      "usdPer": 0.01069147,
-      "perUsd": 93.532501,
+      "usdPer": 0.0106889,
+      "perUsd": 93.555,
       "pair": "USDINR=X"
     },
     "CAD": {
@@ -86,8 +86,8 @@
       "pair": "USDDKK=X"
     },
     "BRL": {
-      "usdPer": 0.17492916,
-      "perUsd": 5.7166,
+      "usdPer": 0.17527255,
+      "perUsd": 5.7054,
       "pair": "USDBRL=X"
     },
     "MXN": {
