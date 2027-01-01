@@ -1,7 +1,7 @@
 {
   "_schema": "valuatio-worldbank-v1",
   "_description": "Annual GDP + trade composition from the World Bank (free API, no key). Data is typically 6-18 months lagged.",
-  "updatedAt": "2026-12-31T21:33:58.906351Z",
+  "updatedAt": "2027-01-01T22:00:37.238033Z",
   "source": "World Bank (api.worldbank.org)",
   "countries": {
     "USA": {
@@ -14,6 +14,8 @@
       "exportsPctGdpYear": "2024",
       "importsPctGdp": 14.0413208226783,
       "importsPctGdpYear": "2024",
+      "tradePctGdp": 25.0160172978284,
+      "tradePctGdpYear": "2024",
       "gdpGrowthPct": 2.16138195623856,
       "gdpGrowthPctYear": "2025",
       "gdpRank": 1
@@ -44,8 +46,6 @@
       "exportsPctGdpYear": "2024",
       "importsPctGdp": 22.8730294879112,
       "importsPctGdpYear": "2024",
-      "tradePctGdp": 44.8529388577573,
-      "tradePctGdpYear": "2024",
       "gdpRank": 4
     },
     "DEU": {
@@ -72,6 +72,8 @@
       "gdpUsdYear": "2025",
       "exportsPctGdp": 22.2061915674267,
       "exportsPctGdpYear": "2025",
+      "importsPctGdp": 24.4609370007594,
+      "importsPctGdpYear": "2025",
       "tradePctGdp": 46.6671285681861,
       "tradePctGdpYear": "2025",
       "gdpGrowthPct": 7.81882437165595,
@@ -132,8 +134,6 @@
       "iso3": "BRA",
       "gdpUsd": 2279920092492.13,
       "gdpUsdYear": "2025",
-      "exportsPctGdp": 17.8207228961707,
-      "exportsPctGdpYear": "2025",
       "importsPctGdp": 17.4707593653367,
       "importsPctGdpYear": "2025",
       "tradePctGdp": 35.2914822615074,
@@ -148,8 +148,6 @@
       "iso3": "CAN",
       "gdpUsd": 2321181506741.59,
       "gdpUsdYear": "2025",
-      "exportsPctGdp": 31.3153010686057,
-      "exportsPctGdpYear": "2025",
       "importsPctGdp": 32.2026267873392,
       "importsPctGdpYear": "2025",
       "tradePctGdp": 63.5179278559448,
@@ -166,8 +164,6 @@
       "gdpUsdYear": "2025",
       "exportsPctGdp": 45.987820410608,
       "exportsPctGdpYear": "2025",
-      "importsPctGdp": 40.521015104263,
-      "importsPctGdpYear": "2025",
       "tradePctGdp": 86.5088355148709,
       "tradePctGdpYear": "2025",
       "gdpGrowthPct": 1.13903989041719,
